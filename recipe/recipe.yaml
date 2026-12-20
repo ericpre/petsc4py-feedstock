@@ -25,7 +25,6 @@ build:
       - if: win
         then:
           - set "CL=/Zc:preprocessor %CL%"
-          - set "LINK=impi.lib %LINK%"
       - '"${{ PYTHON }}" conf/cythonize.py'
       - '"${{ PYTHON }}" -m pip -v install --no-deps --no-build-isolation .'
     env:
